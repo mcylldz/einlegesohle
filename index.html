@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epadem Einlegesohlen</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '878957757959124');
+        fbq('track', 'PageView');
+        fbq('track', 'ViewContent');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=878957757959124&ev=PageView&noscript=1" /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function (m, e, t, r, i, k, a) {
+            m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+            m[i].l = 1 * new Date();
+            for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+            k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+        })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=106173542', 'ym');
+
+        ym(106173542, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", accurateTrackBounce: true, trackLinks: true });
+    </script>
+    <noscript>
+        <div><img src="https://mc.yandex.ru/watch/106173542" style="position:absolute; left:-9999px;" alt="" /></div>
+    </noscript>
+    <!-- /Yandex.Metrika counter -->
+
+<body>
+    <img src="giris.webp" alt="">
+    <a href="#" onclick="handleOrderClick(event)"><img src="10.webp" alt=""></a>
+    <img src="01.webp" alt="">
+    <video src="1.1.mp4" autoplay loop muted playsinline></video>
+    <img src="02.webp" alt="">
+    <a href="#" onclick="handleOrderClick(event)"><img src="10.webp" alt=""></a>
+    <a href="#" onclick="handleOrderClick(event)"><img src="03.webp" alt=""></a>
+    <img src="04.webp" alt="">
+    <img src="05.webp" alt="">
+    <img src="doktorlar.webp" alt="">
+    <a href="#" onclick="handleOrderClick(event)"><img src="10.webp" alt=""></a>
+    <img src="06.webp" alt="">
+    <img src="07.webp" alt="">
+    <a href="#" onclick="handleOrderClick(event)"><img src="10.webp" alt=""></a>
+    <img src="08.webp" alt="">
+    <img src="09.webp" alt="">
+    <a href="#" onclick="handleOrderClick(event)"><img src="10.webp" alt=""></a>
+    <img src="11.webp" alt="">
+    <img src="12.webp" alt="">
+    <a href="#" onclick="handleOrderClick(event)"><img src="10.webp" alt=""></a>
+    <a href="#" onclick="handleOrderClick(event)"><img src="13.webp" alt=""></a>
+    <img src="yorum1.webp" alt="">
+    <img src="yorum2.webp" alt="">
+    <a href="#" onclick="handleOrderClick(event)"><img src="10.webp" alt=""></a>
+    <img src="14.webp" alt="">
+    <a href="#" onclick="handleOrderClick(event)"><img src="15.webp" alt=""></a>
+    <img src="16.webp" alt="">
+    <div
+        style="text-align: center; margin-top: 40px; padding-top: 20px; padding-bottom: 40px; border-top: 1px solid #e2e8f0; font-size: 14px; max-width: 800px; margin-left: auto; margin-right: auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+        <style>
+            .footer-link-home a {
+                color: #64748b;
+                text-decoration: none;
+                margin: 0 10px;
+                display: inline-block;
+                padding: 5px;
+                transition: color 0.2s ease;
+            }
+
+            .footer-link-home a:hover {
+                color: #0f172a;
+                text-decoration: underline;
+            }
+        </style>
+        <span class="footer-link-home">
+            <a href="kontakt.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+            <a href="agb.html">AGB</a>
+            <a href="widerrufsrecht.html">Widerrufsrecht</a>
+            <a href="tracking.html">Sendungsverfolgung</a>
+        </span>
+    </div>
+
+    <script>
+        function handleOrderClick(e) {
+            e.preventDefault();
+
+            // 1. Check for existing assignment
+            let variant = localStorage.getItem('ab_test_variant');
+
+            // 2. Assign if new user
+            if (!variant) {
+                const rand = Math.random();
+                if (rand < 0.3333) {
+                    variant = 'A'; // orderform.html
+                } else if (rand < 0.6666) {
+                    variant = 'B'; // orderform2.html
+                } else {
+                    variant = 'C'; // orderform3.html
+                }
+                localStorage.setItem('ab_test_variant', variant);
+
+                // Track assignment event (optional, for analytics)
+                if (typeof fbq === 'function') {
+                    fbq('trackCustom', 'ABTestAssignment', { variant: variant });
+                }
+            }
+
+            // 3. Redirect based on variant
+            let targetUrl = 'orderform.html';
+            if (variant === 'B') targetUrl = 'orderform2.html';
+            if (variant === 'C') targetUrl = 'orderform3.html';
+
+            window.location.href = targetUrl;
+        }
+    </script>
+</body>
+
+</html>
